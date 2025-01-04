@@ -1,0 +1,1 @@
+[[Nebelond]] and [[Alestra - The Celestial Dragon]] have a more linear view of creation and death, while [[Pyroc]] and [[The Father]] deity emphasize the cyclical nature of life, leading to disagreements between the gods from time to time. 

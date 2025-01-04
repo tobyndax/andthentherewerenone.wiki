@@ -1,0 +1,1 @@
+Also known as Taurun. This is a fairly recent god, born from the need of the people. A need for calm and serenity. 

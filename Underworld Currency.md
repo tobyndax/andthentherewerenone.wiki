@@ -1,0 +1,1 @@
+When paying in the underworld it is not uncommon to pay in monster parts. They are valuable as they can be used for the creation of objects of power, and are tax-exempt due to the difficulty of acquiring them.
