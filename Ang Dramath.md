@@ -10,8 +10,8 @@ In general Ang Dramath do not want their lives recorded as in the past Core-ling
 
 Ang Dramath always venture out to [[The Great Rift]] to acquire materials to construct their Core-lings.
 
-[[ang_dramath_4.png]]
-[[ang_dramath_3.png]]
-[[ang_dramath_2.png]]
-[[ang_dramath_1.png]]
-[[ang_dramath_0.png]]
+[[images/ang_dramath_4.png]]
+[[images/ang_dramath_3.png]]
+[[images/ang_dramath_2.png]]
+[[images/ang_dramath_1.png]]
+[[images/ang_dramath_0.png]]

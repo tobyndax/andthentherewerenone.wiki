@@ -3,6 +3,6 @@ In the winter only Ignis is visible in the sky, in spring Cinder joins it, in su
 
 There are two moons, the twins, of equal size, but opposite phase, both are full at the same time, and waning at the same time. 
 
-[[the_heavens.png]]
+[[images/the_heavens.png]]
 
 [[Note to players]]
