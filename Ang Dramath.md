@@ -12,8 +12,8 @@ Ang Dramath always venture out to [[The Great Rift]] to acquire materials to con
 
 Each Ang Dramath is alive thanks to [[The Core]] situated at the center of their mechanical frame.
 
-![[ang_dramath_4.png]]
-![[ang_dramath_3.png]]
-![[ang_dramath_2.png]]
-![[ang_dramath_1.png]]
-![[ang_dramath_0.png]]
+[[images/ang_dramath_4.png]]
+[[images/ang_dramath_3.png]]
+[[images/ang_dramath_2.png]]
+[[images/ang_dramath_1.png]]
+[[images/ang_dramath_0.png]]
