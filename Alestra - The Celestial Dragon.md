@@ -1,2 +1,1 @@
-[[images/alestra.png]]
-
+![[alestra.png]]
