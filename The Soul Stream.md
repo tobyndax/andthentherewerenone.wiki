@@ -4,3 +4,4 @@ All things have souls, but are not necessarily sentient.
 
 While souls exist in the soul-stream, they are a joined into a shared consciousness. 
 
+![images/Fresco3.png](images/Fresco3.png)
