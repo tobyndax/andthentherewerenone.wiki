@@ -6,13 +6,18 @@ Tracks have been witnessed going there, and from high vantage points a region wh
 
 The intern, [[Frieda Storm]] from [[Auntie Aggies Adventuring Agency]] joins to guide the party there.
 
+![images/theTempest2.png](images/theTempest2.png)
+
 Once they get through the tempest they soon discover a hatch in the ground and venture down into the depths.
 
 ![images/MapSession1.png](images/MapSession1.png)
 
 They discover people in the Library, who are not cooperative and one is not even responding, eventually a fight ensues. 
 
+![images/fightInTheLibrary.png](images/fightInTheLibrary.png)
+
 In the library there are plans on a table and scribbled on a blackboard. Related to [[Thor Dobrik]]
+![images/chalkBoardInLibrary.png](images/chalkBoardInLibrary.png)
 
 They move on towards the large hall as [[Balladin]] hears something he recognizes there.
 The walls are adorned with frescos.
