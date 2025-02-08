@@ -1,1 +1,0 @@
-[[Breaker]] and [[Dancer]] are the two elemental staffs, forged with the power captured from the elemental gods. They've been wielded by [[The Godspawn]] at various times throughout history.

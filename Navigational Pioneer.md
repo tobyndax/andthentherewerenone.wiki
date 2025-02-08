@@ -1,1 +1,0 @@
-Someone did find a way of navigating [[The Living Sea]], but their methods were so esoteric that they were instead ridiculed. [[The Pathfinder Consortium]] figured out their travels in about the same time.

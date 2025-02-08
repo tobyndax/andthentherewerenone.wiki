@@ -1,1 +1,0 @@
-During [[The Great Fall]], the elves sought to reach [[The Eternal Flame]]. They used dangerous magic to attempt to dig through to it, this left an immense chasm in the mountain ranges outside of [[Emberhold]].

@@ -1,1 +1,0 @@
-There's a secret teleportation route from [[Star Dragon Mountain Range]] to [[Elf Island]]

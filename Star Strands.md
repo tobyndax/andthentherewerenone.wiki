@@ -1,1 +1,0 @@
-A magical material woven together, taking on local elemental properties. For example if it's woven in a region associated with fire, the resulting strands will have fire properties. Perhaps making an armor sewn with this will protect against fire. (see [[The Elemental Regions]]).

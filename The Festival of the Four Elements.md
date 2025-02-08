@@ -1,1 +1,0 @@
-Every 100 years the festival of the four elements is held at [Peninsula of the Elements], the temple is restored and a two months long festival is held. Most of the population pilgrimage to the temple to join the festivities. The peninsula is split into four sections each representing one of the four elements. (Earth Wind Water and Fire.)

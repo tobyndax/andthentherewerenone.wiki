@@ -1,1 +1,0 @@
-The last ride is a story told about the final assault led by the [[Vespera - The first Ang Dramath]], against the elves.

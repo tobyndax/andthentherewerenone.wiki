@@ -1,1 +1,0 @@
-[[images/alestra.png]]

@@ -1,1 +1,0 @@
-The large desert like area on the western continent is known as the Scorched Flats.
