@@ -1,0 +1,1 @@
+There's said to be a great library with ancient knowledge still present on [[Elf Island]]. 
