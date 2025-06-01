@@ -1,0 +1,1 @@
+Comes from a small town nearby to Candlekeep, [[The Glade]].

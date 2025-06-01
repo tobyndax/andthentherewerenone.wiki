@@ -1,0 +1,1 @@
+The explosive master at the the [[Mage Guild]]

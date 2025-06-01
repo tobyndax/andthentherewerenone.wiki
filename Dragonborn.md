@@ -10,3 +10,5 @@ At one of the highest peaks in the [[Star Dragon Mountain Range]], resides [[The
 
 **Current Situation:** No dragon eggs have been laid in the past seven years. 
 [[The Stillening]]
+
+Green are makers.

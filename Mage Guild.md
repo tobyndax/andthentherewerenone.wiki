@@ -1,0 +1,1 @@
+The mage guild in [[The Rock]], helped out during the explosion with expertise on [[The Remote Device]] 

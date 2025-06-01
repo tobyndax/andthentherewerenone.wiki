@@ -1,1 +1,1 @@
-**Delicacy:** Monster-meatstick, with slow-cooked stew being a finer version.
+**Delicacy:** Monster-meatstick, with slow-cooked stew being a finer version aka slarvsylta.
