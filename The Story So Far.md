@@ -132,6 +132,9 @@ The factions, decide to, at least for the time being, withdraw from The Rock, me
 
 This is the largest set-back to the cooperation of the peoples of Eradia since the time before [[The Great Fall]].
 
+All over the city, graffiti or other shout-outs calling for [[The Godspawn]] start to appear. 
+The graffiti is inspired by ![images/TheBrooch.png](images/TheBrooch.png)
+
 A letter aimed at the old man in the temple has arrived to The Rock. Due to the circumstances this ends up in the possession of [[Thor Dobrik]].
 It requests that the piece of the flame, that is held in The Rock, is promptly returned to [[Emberhold]]. A group of individuals, all black-eyed, attacked [[Emberhold]] and somehow snuffed out the flame held there. While unthinkable, and they are not quite sure how it is even possible. [[The Letter Concerning The Flame]]
 
