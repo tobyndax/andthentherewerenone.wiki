@@ -16,4 +16,4 @@ We are even now. Stay out of my way in the future.
 
 — Elara
 
-[[ElarasNote.png]]
+![images/ElarasNote.png](images/ElarasNote.png)

@@ -21,7 +21,7 @@
 
 | Hero | Notes |
 | :--- | :--- |
-| **[[Diamraak]]** | Dragonborn cleric of [[Alestra - The Celestial Dragon\|Alestra]] · See also: [[Diamraaks injury]] |
+| **[[Diamraak]]** | Dragonborn cleric of [[Alestra - The Celestial Dragon]] · See also: [[Diamraaks injury]] |
 | **[[Siirash Flamefury]]** | Scald barbarian & flamewarden of [[Pyroc]] · See also: [[Siirash Dream]] |
 | **[[Zoie Stone]]** | Half-elf paladin of [[The Father]] · See also: [[Zoies Oath]] |
 | **[[Balladin]]** | [[Ang Dramath]] bard (currently missing) |
