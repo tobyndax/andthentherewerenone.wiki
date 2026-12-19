@@ -230,28 +230,28 @@ A woman arrives through the gates and Phobos and the guards salute. She talks wi
 
 ## Session 10
 
-The party raided the dungeons beneath [[Candlekeep]], freed [[Phobos The Captain|Captain Phobos]] and his crew, sealed the Eternal Flame in a crystalline vessel, looted ancient relics (*Signet Ring of Protection*, *Oathbearer's Gilded Gauntlets*, *Tome of Forgotten Verses*, *Axe of the Reckless Echo*), and watched [[Elara]] claim [[The Brooch]].
+The party raided the dungeons beneath [[Candlekeep]], freed [[Phobos The Captain]] and his crew, sealed the Eternal Flame in a crystalline vessel, looted ancient relics (*Signet Ring of Protection*, *Oathbearer's Gilded Gauntlets*, *Tome of Forgotten Verses*, *Axe of the Reckless Echo*), and watched [[Elara]] claim [[The Brooch]].
 
 ## Sessions 11–14
 
-Splitting up to protect the flame, the party descended through [[Shimmerhollow]] into [[Hollowskeep|Hollow's Keep]], a pre-Fall subterranean city built to shelter mortals from the gods. In the research facilities they recovered maps, "Hushbane" prototypes, and Entry 14 of the Godspawn diary, and encountered their first Hush Void entity.
+Splitting up to protect the flame, the party descended through [[Shimmerhollow]] into [[Hollowskeep]], a pre-Fall subterranean city built to shelter mortals from the gods. In the research facilities they recovered maps, "Hushbane" prototypes, and Entry 14 of the Godspawn diary, and encountered their first Hush Void entity.
 
 ## Sessions 15–17
 
-Through the [[Rosetta Stone]], the party saw historical visions: [[The Godspawn]] engineered [[The Hush or Drowsbane|The Hush (Drowsbane)]] as a global sleeping spell to starve the parasitic gods, but a laboratory surge corrupted it into predatory shadows that consumed 50,000 souls. When shadows attacked the mess hall, the true [[Headmaster Merx]] sacrificed himself casting *Dawn* to cover the retreat. [[Balladin]] fell again, and [[Zoie Stone|Zoie]] sealed the [[Emberhold]] gateway to contain the plague.
+Through the [[Rosetta Stone]], the party saw historical visions: [[The Godspawn]] engineered [[The Hush or Drowsbane]] as a global sleeping spell to starve the parasitic gods, but a laboratory surge corrupted it into predatory shadows that consumed 50,000 souls. When shadows attacked the mess hall, the true [[Headmaster Merx]] sacrificed himself casting *Dawn* to cover the retreat. [[Balladin]] fell again, and [[Zoie Stone]] sealed the [[Emberhold]] gateway to contain the plague.
 
 ## Sessions 18–19
 
 Over a two-month interlude:
-- **[[Alestra - The Celestial Dragon|Alestra]] died.** Divine magic faltered; Dragonborn clerics needed refined [[Dust]] to channel prayers.
-- The Dragonborn Council restricted Dust exports; [[The Pathfinder Consortium|the Pathfinder Consortium]] retaliated by cutting trade lines.
+- **[[Alestra - The Celestial Dragon]] died.** Divine magic faltered; Dragonborn clerics needed refined [[Dust]] to channel prayers.
+- The Dragonborn Council restricted Dust exports; [[The Pathfinder Consortium]] retaliated by cutting trade lines.
 - The [[Scalds]] debated [[The Rekindling]] (sacrificing one-third of their population) amid rumors of [[Sirena Brightflame - The Flameless child]].
 - [[Elara]] froze an entire section of the ocean, intercepting maritime shipping.
 - The party discovered the secret [[Corvid]] island gathering in The Mist and learned that [[Paulina Le Marco]] is a Corvid who sees all Corvid and Consortium communications.
 
 ## Sessions 20–23
 
-[[Elara]] attacked the transport ship on frozen seas; [[Phobos The Captain|Phobos]] leaped overboard with the flame. [[Balladin]] departed for [[Brightstone]] (accompanied by Archimedes) and [[Nilron]] joined the party. The heroes established live two-way written communication with an amnesiac [[Elara]] through the Godspawn Diary. Sailing on the *Yellow Nautimus* with [[Fearsome Freddie]], they reached [[Elf Island]]—floating landmasses leaking turquoise-gold Soul Stream energy—and defeated an elven revenant.
+[[Elara]] attacked the transport ship on frozen seas; [[Phobos The Captain]] leaped overboard with the flame. [[Balladin]] departed for [[Brightstone]] (accompanied by Archimedes) and [[Nilron]] joined the party. The heroes established live two-way written communication with an amnesiac [[Elara]] through the Godspawn Diary. Sailing on the *Yellow Nautimus* with [[Fearsome Freddie]], they reached [[Elf Island]]—floating landmasses leaking turquoise-gold Soul Stream energy—and defeated an elven revenant.
 
 ## Sessions 24–27
 
@@ -263,11 +263,11 @@ Five factions converged on Monster Island—Ang Dramath Vanguard, Dragonborn Cle
 
 ## Sessions 29–30
 
-Charging up the volcanic slopes through an open Rosetta vault door, steam vents, electrified pools, and damaged core-keepers, the party reached the central caldera and found [[Agatha|Auntie Aggie]] at the console. Aggie planned to sacrifice herself to transfer Eliza into a soul-vessel rather than let [[Elara]] harvest Eliza to supercharge the Hush.
+Charging up the volcanic slopes through an open Rosetta vault door, steam vents, electrified pools, and damaged core-keepers, the party reached the central caldera and found [[Agatha]] at the console. Aggie planned to sacrifice herself to transfer Eliza into a soul-vessel rather than let [[Elara]] harvest Eliza to supercharge the Hush.
 
 ## Sessions 31–33
 
-[[Elara]] arrived. [[Diamraak]] triggered the journal binding ritual, banishing [[Zoie Stone|Zoie]] into an emotional plane with young Eliza and forcing a multi-stage fight against the Split Elaras. Diamraak suffered permanent necrotic damage, withering his left arm into the Grey Arm ([[Diamraaks injury]]). In the climax, **Auntie Aggie took Eliza's place inside the machine**, falling into a deep magical coma. Eliza was freed in youthful mortal form, and the book fragment restored Elara's memories. When questioned about the four gods, Elara named [[Alestra - The Celestial Dragon|Alestra]], [[Pyroc]], [[Nebelond]], and a fourth entity drowned out by deafening static. Elara took Eliza and teleported away.
+[[Elara]] arrived. [[Diamraak]] triggered the journal binding ritual, banishing [[Zoie Stone]] into an emotional plane with young Eliza and forcing a multi-stage fight against the Split Elaras. Diamraak suffered permanent necrotic damage, withering his left arm into the Grey Arm ([[Diamraaks injury]]). In the climax, **Auntie Aggie took Eliza's place inside the machine**, falling into a deep magical coma. Eliza was freed in youthful mortal form, and the book fragment restored Elara's memories. When questioned about the four gods, Elara named [[Alestra - The Celestial Dragon]], [[Pyroc]], [[Nebelond]], and a fourth entity drowned out by deafening static. Elara took Eliza and teleported away.
 
 ## Session 34
 
@@ -282,7 +282,7 @@ The party arrived in [[Brightstone]], visited [[Balladin]]'s old quarters (heari
 
 ## Session 36
 
-- **Crafting:** The party met eccentric [[Ang Dramath]] **Tally** (helping craft the *Oculus of the Severed Stream*, usable once per session) and master smith **Zack** (a half-elf who speaks Scald via a lantern). [[Siirash Flamefury|Siirash]] helped forge his upgraded axe using a Star Strand—blowing out the smithy in the process, though the axe succeeded and is signed "Zack". ([[Nilron]] picked up 2–3 items off-screen.)
-- **The Hush Vial:** Prompted by [[The Father]], [[Zoie Stone|Zoie]] cast *Detect Evil and Good*; the vial of "hush" in [[Diamraak]]'s backpack radiated evil.
+- **Crafting:** The party met eccentric [[Ang Dramath]] **Tally** (helping craft the *Oculus of the Severed Stream*, usable once per session) and master smith **Zack** (a half-elf who speaks Scald via a lantern). [[Siirash Flamefury]] helped forge his upgraded axe using a Star Strand—blowing out the smithy in the process, though the axe succeeded and is signed "Zack". ([[Nilron]] picked up 2–3 items off-screen.)
+- **The Hush Vial:** Prompted by [[The Father]], [[Zoie Stone]] cast *Detect Evil and Good*; the vial of "hush" in [[Diamraak]]'s backpack radiated evil.
 - **Elara's Letter:** At the [[Corvid]] Exchange, Diamraak received [[Note to Party from Elara]] and later shared it with the party. They debated whether to head toward [[Hollow]] (and Karo) or split up.
 - **Thor Dobrik Arrives:** [[Thor Dobrik]] rode through [[Brightstone]]'s gates wearing an iron crown. Zoie rushed forward and cast *Detect Evil and Good*—Dobrik radiated good.

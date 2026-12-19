@@ -1,6 +1,6 @@
 # Blaze Hearthguard
 
-A [[Scalds|Scald]] residing in [[Emberhold]] and an old contact of [[Agatha|Auntie Aggie]].
+A [[Scalds]] residing in [[Emberhold]] and an old contact of [[Agatha]].
 
 ## What the Party Knows
 
