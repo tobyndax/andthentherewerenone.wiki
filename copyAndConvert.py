@@ -2,9 +2,24 @@ import os
 import shutil
 import re
 import argparse
+from pathlib import Path
+
+def _copy_and_update_file(source_path, relative_path, output_folder, output_images_folder, input_folder):
+    parts = {part.lower() for part in Path(relative_path).parts}
+    if "images" in parts:
+        destination_path = os.path.join(output_images_folder, os.path.basename(source_path))
+    else:
+        destination_path = os.path.join(output_folder, os.path.basename(source_path))
+
+    os.makedirs(os.path.dirname(destination_path), exist_ok=True)
+    shutil.copy2(source_path, destination_path)
+
+    if source_path.endswith(".md"):
+        update_image_links(destination_path, relative_path, input_folder)
+
 
 def process_wiki_folder(input_folder, output_folder):
-    """Processes wiki, flattening Public, updating image links."""
+    """Processes wiki, flattening Public and updating image links."""
 
     public_folder = os.path.join(input_folder, "Public")
     output_images_folder = os.path.join(output_folder, "images")
@@ -14,26 +29,22 @@ def process_wiki_folder(input_folder, output_folder):
         print(f"Error: Public folder not found in {input_folder}")
         return
 
-    for root, dirs, files in os.walk(public_folder):  # Now walks subdirectories
+    for root, dirs, files in os.walk(public_folder):
         for file in files:
             source_path = os.path.join(root, file)
             relative_path = os.path.relpath(source_path, public_folder)
 
-            # Determine output path, flattening but keeping images in "images"
-            if "Images" in relative_path:
+            parts = {part.lower() for part in Path(relative_path).parts}
+            if "images" in parts:
                 destination_path = os.path.join(output_images_folder, file)
             else:
                 destination_path = os.path.join(output_folder, file)
 
-            # Create any necessary subdirectories in the output (for files that aren't images)
-            output_dir = os.path.dirname(destination_path)
-            os.makedirs(output_dir, exist_ok=True)  # Create subfolders as needed
-
+            os.makedirs(os.path.dirname(destination_path), exist_ok=True)
             shutil.copy2(source_path, destination_path)
 
             if file.endswith(".md"):
                 update_image_links(destination_path, relative_path, input_folder)
-
 
 def update_image_links(file_path, relative_path_from_public, input_folder):
     """Updates image links in markdown, handling missing images."""
