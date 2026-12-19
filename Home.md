@@ -47,7 +47,7 @@
 ## Key Figures
 
 - **The Godspawn:** [[Elara]] · [[Davos]] *(plus Eliza & Karo)*
-- **Allies & Contacts:** [[Agatha|Auntie Aggie]] · [[Rixraxx]] · [[Blaze Hearthguard]] · [[Paulina Le Marco]] · [[Archibald]] · [[Frieda Storm]] · [[Tomlin D'Avallo]] · [[Ion]] · [[Linos Draxar]] · [[Franko Adreen]] · [[Headmaster Merx]] · [[Headlibrarian Angelina]] · [[Sirena Brightflame - The Flameless child]]
+- **Allies & Contacts:** [[Agatha]] · [[Rixraxx]] · [[Blaze Hearthguard]] · [[Paulina Le Marco]] · [[Archibald]] · [[Frieda Storm]] · [[Tomlin D'Avallo]] · [[Ion]] · [[Linos Draxar]] · [[Franko Adreen]] · [[Headmaster Merx]] · [[Headlibrarian Angelina]] · [[Sirena Brightflame - The Flameless child]]
 - **Leaders & Officials:** [[Thor Dobrik]] · [[Tristan]] · [[High Marshal Vaelen of the Ang Dramath]] · [[Clark De'Qlercue]]
 - **Seafarers & Crew:** [[Phobos The Captain]] · [[Eleonore The Navigator]] · [[Cinder The Boatswain]] · [[Grok The Deck Sweeper]] · [[Skyla The Lookout]] · [[Fearsome Freddie]]
 - **The Tempest Investigation:** [[The first investigators]] · [[Esther D'Roe]] · [[Franklin Peters]] · [[Faux Merx]]
