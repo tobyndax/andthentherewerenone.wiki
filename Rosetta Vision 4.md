@@ -1,0 +1,1 @@
+[[Siirash Flamefury]] sees the creation of [[The Scar]]. He sees the elves using a machine, claiming to need to dig something out. 

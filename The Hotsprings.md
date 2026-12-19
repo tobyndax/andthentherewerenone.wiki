@@ -1,1 +1,1 @@
-[[images/TheHotsprings.png]]
+![images/TheHotsprings.png](images/TheHotsprings.png)

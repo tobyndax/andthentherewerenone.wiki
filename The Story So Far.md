@@ -134,6 +134,7 @@ This is the largest set-back to the cooperation of the peoples of Eradia since t
 
 All over the city, graffiti or other shout-outs calling for [[The Godspawn]] start to appear. 
 The graffiti is inspired by ![images/TheBrooch.png](images/TheBrooch.png)
+![images/TheBroochGrafitti.png](images/TheBroochGrafitti.png)
 
 A letter aimed at the old man in the temple has arrived to The Rock. Due to the circumstances this ends up in the possession of [[Thor Dobrik]].
 It requests that the piece of the flame, that is held in The Rock, is promptly returned to [[Emberhold]]. A group of individuals, all black-eyed, attacked [[Emberhold]] and somehow snuffed out the flame held there. While unthinkable, and they are not quite sure how it is even possible. [[The Letter Concerning The Flame]]
@@ -161,3 +162,127 @@ Letter of introduction to the [[Headmaster Merx]]
 [[Diamraak]], visits the postal [[Corvid]] and sends a message to [[Candlekeep]] warning about an attack. 
 
 Phobos brings them onwards towards [[Candlekeep]]
+
+Watchful eyes spy on the heroes from the port as they leave.
+## Session 7
+
+The party helps out on the ship while travelling towards Candlekeep.
+![images/ZoieTowardsCandlekeep.png](images/ZoieTowardsCandlekeep.png)
+![images/BalladinOnBoat.png](images/BalladinOnBoat.png)![images/ThePartyOnTheBoat.png](images/ThePartyOnTheBoat.png)
+![images/SirrashOnTheBoat.png](images/SirrashOnTheBoat.png)![images/DiamraakOnBoat.png](images/DiamraakOnBoat.png)
+
+A disturbance below deck, proves to be animated boxes and a animated bed. Trying to kill our heroes. 
+![images/LivingCanon2.png](images/LivingCanon2.png)
+
+![images/LivingCanon1.png](images/LivingCanon1.png)
+
+The fight is tough and Balladin is down for the count. The heroes manage to win in the end, but Balladins core is cracked.
+
+The animated items all have glyphs, and Zoie and Diam manage to determine that the glyphs have to do with "life" and "control".
+![images/LivingRubble.png](images/LivingRubble.png)
+
+[[Balladin]] finds himself in a desert with black sand and a fireplace, he is visited by an entity,[[ The Fifth]]. [[A vision with The Fifth]]
+
+## Session 8
+
+Off in the distance on land, they spot caravans of people heading towards the north. Zoie talks to a seagull which says the convoy is coming from [[Candlekeep]]. 
+
+![images/TheConvoyTowardsShimmerHollow.png](images/TheConvoyTowardsShimmerHollow.png)![images/ZoieTalkingToSeagull.png](images/ZoieTalkingToSeagull.png)
+
+They arrive at [[Candlekeep]], it is vibrating with an air of dust and magic, but is uncommonly calm otherwise. Nearly empty. 
+![images/Candlekeep.png](images/Candlekeep.png)
+
+They find and talk to [[Headmaster Merx]], who wants them to help prepare the flame from the lighthouse for transport. However, something about the other parts of the flame being destroyed has triggered the safety systems. Five challenges, for the five races, must be passed. [[Scalds]] are on their way to collect the flame, however they should have come here already... 
+
+The trial of (emotional) strength. [[Zoie Stone]] crushes the trial by lifting an impossibly heavy anchor which was not the quite the point...  
+![images/ZoieLiftingAnchor.png](images/ZoieLiftingAnchor.png)
+
+[[Siirash Flamefury]] jumps across the checkered floor and reaches the other side in time.
+![images/TheDexPuzzle.png](images/TheDexPuzzle.png)
+
+[[Diamraak]] figures out which flask contains the potion of healing.
+![images/TheVialPuzzle.png](images/TheVialPuzzle.png)
+
+[[Balladin]] moves the viewers to tears and laughter with his performance. 
+![images/BalladinPerforming.png](images/BalladinPerforming.png)
+
+[[Headmaster Merx]] flicks the correct switches.
+![images/LeverPuzzle.png](images/LeverPuzzle.png)
+
+## Session 9 
+
+The final challenge is the guardians of the chamber. Supposedly a Manticore. Everyone is quite suprised when standing face to face with a Wyvern instead. Merx is acting strange and goes for the flame instead of helping. [[Zoie Stone]] notices a celestial aura from Merx.
+The party figures out that Merx wants the flame for himself for some reason, but stops him. He is killed in the process and once he dies, an illusion spell is dropped and left before them is a half-elf, with dark eyes which leak goo. 
+![images/FauxMerx2.png](images/FauxMerx2.png)
+
+Balladin is back in the black-sand desert again. This time he is shortly joined by a true-blood elf. [[Trialla]].
+![images/BalladinAndFauxMerx.png](images/BalladinAndFauxMerx.png)
+
+Once the fighting is done they look out through the blinders of the lighthouse tower and see Phobos and the crew being arrested and escorted away by Clark De Qlercue. 
+
+A woman arrives through the gates and Phobos and the guards salute. She talks with Phobos and the head off into the keep. 
+![images/CandleKeepCourtyard3.png](images/CandleKeepCourtyard3.png)
+![images/CandlekeepCourtyard2.png](images/CandlekeepCourtyard2.png)
+
+![images/CandlekeepCourtyard.png](images/CandlekeepCourtyard.png)
+
+
+
+## Session 10
+
+The party raided the dungeons beneath [[Candlekeep]], freed [[Phobos The Captain|Captain Phobos]] and his crew, sealed the Eternal Flame in a crystalline vessel, looted ancient relics (*Signet Ring of Protection*, *Oathbearer's Gilded Gauntlets*, *Tome of Forgotten Verses*, *Axe of the Reckless Echo*), and watched [[Elara]] claim [[The Brooch]].
+
+## Sessions 11–14
+
+Splitting up to protect the flame, the party descended through [[Shimmerhollow]] into [[Hollowskeep|Hollow's Keep]], a pre-Fall subterranean city built to shelter mortals from the gods. In the research facilities they recovered maps, "Hushbane" prototypes, and Entry 14 of the Godspawn diary, and encountered their first Hush Void entity.
+
+## Sessions 15–17
+
+Through the [[Rosetta Stone]], the party saw historical visions: [[The Godspawn]] engineered [[The Hush or Drowsbane|The Hush (Drowsbane)]] as a global sleeping spell to starve the parasitic gods, but a laboratory surge corrupted it into predatory shadows that consumed 50,000 souls. When shadows attacked the mess hall, the true [[Headmaster Merx]] sacrificed himself casting *Dawn* to cover the retreat. [[Balladin]] fell again, and [[Zoie Stone|Zoie]] sealed the [[Emberhold]] gateway to contain the plague.
+
+## Sessions 18–19
+
+Over a two-month interlude:
+- **[[Alestra - The Celestial Dragon|Alestra]] died.** Divine magic faltered; Dragonborn clerics needed refined [[Dust]] to channel prayers.
+- The Dragonborn Council restricted Dust exports; [[The Pathfinder Consortium|the Pathfinder Consortium]] retaliated by cutting trade lines.
+- The [[Scalds]] debated [[The Rekindling]] (sacrificing one-third of their population) amid rumors of [[Sirena Brightflame - The Flameless child]].
+- [[Elara]] froze an entire section of the ocean, intercepting maritime shipping.
+- The party discovered the secret [[Corvid]] island gathering in The Mist and learned that [[Paulina Le Marco]] is a Corvid who sees all Corvid and Consortium communications.
+
+## Sessions 20–23
+
+[[Elara]] attacked the transport ship on frozen seas; [[Phobos The Captain|Phobos]] leaped overboard with the flame. [[Balladin]] departed for [[Brightstone]] (accompanied by Archimedes) and [[Nilron]] joined the party. The heroes established live two-way written communication with an amnesiac [[Elara]] through the Godspawn Diary. Sailing on the *Yellow Nautimus* with [[Fearsome Freddie]], they reached [[Elf Island]]—floating landmasses leaking turquoise-gold Soul Stream energy—and defeated an elven revenant.
+
+## Sessions 24–27
+
+Ascending an [[Ang Dramath]] elevator into a hollow cavern, the party found [[Davos]] fused into an extraction engine after 350 years of stasis. Dying and confused, he urged them to find [[Elara]], Eliza, and Karo. Severing the machine killed Davos and triggered celestial moonbeams across [[Eradia]] pinpointing Monster Island and [[Hollow]]. They defeated defending tinker-bots and escaped with cursed gear (Mithral Plate and Periapt of Wound Closing).
+
+## Session 28
+
+Five factions converged on Monster Island—Ang Dramath Vanguard, Dragonborn Clergy, Republic of [[The Rock]] / Arena Mercenaries, Pathfinder Consortium, and Scalds—whipped into frenzy by an "Emotional Tempest" from Eliza's failing containment. The party met Zoie's gladiator acquaintance Lucy, handed Davos's broken core to Ang Dramath commanders, and spotted Elara's black-sailed armada arriving.
+
+## Sessions 29–30
+
+Charging up the volcanic slopes through an open Rosetta vault door, steam vents, electrified pools, and damaged core-keepers, the party reached the central caldera and found [[Agatha|Auntie Aggie]] at the console. Aggie planned to sacrifice herself to transfer Eliza into a soul-vessel rather than let [[Elara]] harvest Eliza to supercharge the Hush.
+
+## Sessions 31–33
+
+[[Elara]] arrived. [[Diamraak]] triggered the journal binding ritual, banishing [[Zoie Stone|Zoie]] into an emotional plane with young Eliza and forcing a multi-stage fight against the Split Elaras. Diamraak suffered permanent necrotic damage, withering his left arm into the Grey Arm ([[Diamraaks injury]]). In the climax, **Auntie Aggie took Eliza's place inside the machine**, falling into a deep magical coma. Eliza was freed in youthful mortal form, and the book fragment restored Elara's memories. When questioned about the four gods, Elara named [[Alestra - The Celestial Dragon|Alestra]], [[Pyroc]], [[Nebelond]], and a fourth entity drowned out by deafening static. Elara took Eliza and teleported away.
+
+## Session 34
+
+The party flooded the caldera, recovered two dark red [[Star Strands]], and emerged to pacified factions. They dispatched three missives:
+1. To [[Paulina Le Marco]] (via [[Fearsome Freddie]] & ship): Find [[Blaze Hearthguard]] in [[Emberhold]] and bring him to [[Rixraxx]] in the [[Star Dragon Mountain Range]].
+2. To [[Rixraxx]] (via Kraxx): Expect a mutual friend of Aggie and rendezvous in the [[Star Dragon Mountain Range]].
+3. To [[Thor Dobrik]] (via Lucy): Urge racial unity and announce their departure for [[Brightstone]].
+
+## Session 35
+
+The party arrived in [[Brightstone]], visited [[Balladin]]'s old quarters (hearing his construct neighbors Bolta and Skruppel sing blues ballads), shopped in the bazaar, and learned at *Svanen Flyger Igen* that **Lord Chancellor [[Thor Dobrik]]** would arrive at the city gates in two days.
+
+## Session 36
+
+- **Crafting:** The party met eccentric [[Ang Dramath]] **Tally** (helping craft the *Oculus of the Severed Stream*, usable once per session) and master smith **Zack** (a half-elf who speaks Scald via a lantern). [[Siirash Flamefury|Siirash]] helped forge his upgraded axe using a Star Strand—blowing out the smithy in the process, though the axe succeeded and is signed "Zack". ([[Nilron]] picked up 2–3 items off-screen.)
+- **The Hush Vial:** Prompted by [[The Father]], [[Zoie Stone|Zoie]] cast *Detect Evil and Good*; the vial of "hush" in [[Diamraak]]'s backpack radiated evil.
+- **Elara's Letter:** At the [[Corvid]] Exchange, Diamraak received [[Note to Party from Elara]] and later shared it with the party. They debated whether to head toward [[Hollow]] (and Karo) or split up.
+- **Thor Dobrik Arrives:** [[Thor Dobrik]] rode through [[Brightstone]]'s gates wearing an iron crown. Zoie rushed forward and cast *Detect Evil and Good*—Dobrik radiated good.

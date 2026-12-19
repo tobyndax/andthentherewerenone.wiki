@@ -12,3 +12,6 @@ At one of the highest peaks in the [[Star Dragon Mountain Range]], resides [[The
 [[The Stillening]]
 
 Green are makers.
+
+
+As the distributors of the dust they see it as their duty to distribute it. 

@@ -8,3 +8,7 @@ One place where finding Corvids is almost guaranteed is at [[Candlekeep]] where 
 [[Corvid]] also acts as one of two ways of long-distance communication. They transport corvid-coded messages from town-to-town by word-of-beak. 
 Your other option would be [[The Pathfinder Consortium]]
 
+The Corvid does have a home city, but it is secret. 
+It is a moving island, floating sometimes in the sky, sometimes in the air. 
+Covered by the mist. 
+

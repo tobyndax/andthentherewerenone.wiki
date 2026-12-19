@@ -1,0 +1,1 @@
+The Scalds believe that they can rekindle a new flame, by sacrificing a large part of the population.

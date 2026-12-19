@@ -1,1 +1,1 @@
-[[images/Newspaper.png]]
+![images/Newspaper.png](images/Newspaper.png)

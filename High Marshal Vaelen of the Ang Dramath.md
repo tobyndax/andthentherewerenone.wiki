@@ -1,0 +1,1 @@
+**Role:** Military Regent and High Commander of [[Brightstone]].

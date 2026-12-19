@@ -6,3 +6,6 @@ There are two moons, the twins, of equal size, but opposite phase, both are full
 ![images/the_heavens.png](images/the_heavens.png)
 
 [[Note to players]]
+
+![images/astrolab1.png](images/astrolab1.png)
+![images/astrolabe2.png](images/astrolabe2.png)

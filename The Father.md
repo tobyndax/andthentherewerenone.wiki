@@ -1,1 +1,1 @@
-Also known as Taurun. This is a fairly recent god, born from the need of the people. A need for calm and serenity. 
+Also known as Taurun. This is a fairly recent god, sometime in the past 200 years the following grew, born from the need of the people. A need for calm and serenity. 
